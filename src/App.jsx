@@ -970,7 +970,7 @@ const SuperAdminSideNav = () => {
 
 // Employee Pages
 const EmployeeDashboard = () => {
-  const { currentUser, activities, completeActivity, showNotification } = useContext(AppContext);
+  const { currentUser, setCurrentUser, activities, completeActivity, showNotification } = useContext(AppContext);
   const [showCheckinModal, setShowCheckinModal] = useState(false);
   const [checkinData, setCheckinData] = useState({
     mood: 3,
@@ -1616,7 +1616,7 @@ const AdminDashboard = () => {
   ];
 
   return (
-    <div className={`min-h-screen bg-gradient-to-br from-orange-50 to-pink-50 ${!false ? 'ml-64' : 'ml-20'}`}>
+    <div className={`min-h-screen bg-gradient-to-br from-orange-50 to-pink-50 ${!sidebarCollapsed ? 'ml-64' : 'ml-20'}`}>
       <Header title="Admin Dashboard" />
       
       <div className="p-6 space-y-6">
